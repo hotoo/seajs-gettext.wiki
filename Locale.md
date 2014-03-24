@@ -158,3 +158,9 @@
 |  |  | 英语-印度 | en-in | 16393 | 0x4009 |
 |  |  | 英语-马来西亚 | en-my | 17417 | 0x4409 |
 |  |  | 英语-新加坡 | en-sg | 18441 | 0x4809 |
+
+
+## 参考
+
+* [区域设置](http://zh.wikipedia.org/wiki/%E5%8C%BA%E5%9F%9F%E8%AE%BE%E7%BD%AE)
+* [Microsoft Locale ID Values](http://msdn.microsoft.com/en-us/library/ms912047(WinEmbedded.10).aspx)
