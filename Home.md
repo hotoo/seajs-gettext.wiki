@@ -1,1 +1,1 @@
-Welcome to the seajs-gettext wiki!
+* [[Locale]]
